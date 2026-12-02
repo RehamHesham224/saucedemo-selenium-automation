@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- The suite file tells TestNG which test classes to run, and in what groups. -->
+<suite name="SauceDemo UI Suite" verbose="1">
+
+    <test name="Login">
+        <classes>
+            <class name="qa.saucedemo.tests.LoginTests"/>
+        </classes>
+    </test>
+    <test name="Products">
+        <classes>
+            <class name="qa.saucedemo.tests.ProductSortingTests"/>
+        </classes>
+    </test>
+    <test name="Cart">
+        <classes>
+            <class name="qa.saucedemo.tests.CartTests"/>
+        </classes>
+    </test>
+    <test name="Checkout">
+        <classes>
+            <class name="qa.saucedemo.tests.CheckoutTests"/>
+        </classes>
+    </test>
+</suite>
